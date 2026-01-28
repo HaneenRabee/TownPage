@@ -1,0 +1,191 @@
+* {
+  padding: 0rem;
+  margin: 0rem;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.first {
+  height: 100vh;
+  background: url(media/home.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.right {
+  display: flex;
+  gap: 1.5em;
+  transition: 0.5s;
+}
+
+.right :not(.intro){
+  color: blue;
+}
+.intro:hover {
+  color: blue;
+}
+
+.csstemp{
+  color: #757ca1;
+}
+
+.site {
+  color: blue;
+}
+.site:hover{
+  color: rgb(12, 12, 12);
+}
+.middle {
+  color: white;
+  display: flex;
+  flex-basis: 45%;
+  justify-content: center;
+  align-items: end;
+}
+.middlecontent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  text-align: center;
+}
+
+.middlecontent h1 {
+  font-size: 2.8rem;
+}
+
+.middlecontent p {
+  font-size: 1rem;
+}
+
+.myname{
+  color: blue;
+}
+.second{
+  display: flex;
+  padding: 3rem;
+ width: 100%;
+ justify-content: center;
+ align-items: center;
+ gap: 1.5rem;
+
+}
+
+.left2{
+  width: 40%;
+}
+
+.left2 img{
+  width:90%;
+}
+
+
+.right2{
+  width: 40%;
+}
+
+.right2 h1{
+font-size: 2.5rem;
+color: blue;
+}
+
+.right2 p{
+  margin-top: 1.7rem;
+  font-size: 1.2rem;
+  width: 80%;
+}
+
+.right2 button{
+  margin-top: 1.2rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: blue solid;
+  border-radius: 8px;
+  background: blue;
+  color: white;
+}
+
+.right2:hover button{
+  background:rgb(2, 2, 83) ;
+  border:rgb(2, 2, 83)  solid;
+}
+
+.third{
+  background: linear-gradient(180deg, #e3987f, #5c648c);
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem;
+  width: 100%;
+  gap: 0rem;
+}
+.content{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  width: 30%;
+  gap: 1rem;
+}
+.content h1{
+font-size: 2.5rem;
+color: white;
+}
+
+.content a{
+  color: blue;
+}
+.content:hover a{
+  color: rgb(35, 35, 103);
+}
+
+.content p{
+  color: rgb(54, 51, 51);
+  width: 80%;
+  font-size: 1rem;
+  
+}
+
+.fourth{
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  align-items: center;
+  gap: 3rem;
+}
+.paragraph{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+.paragraph h1{
+  font-size: 2.5rem;
+  color: blue;
+}
+
+.paragraph p{
+  font-size: 1.2rem;
+  width: 55%;
+}
+.images img{
+  padding: 0.4rem;
+  width: 200px;
+  height: 230px;
+  transition: 0.2s ease-in-out;
+}
+
+.images img:hover{
+  transform: scale(1.1);
+}
